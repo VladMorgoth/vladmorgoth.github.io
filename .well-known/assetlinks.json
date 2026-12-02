@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.vladmorgoth.orientamento",
+    "sha256_cert_fingerprints": [
+      "E2:DE:1C:17:1E:8A:C4:F4:87:3C:A1:7E:16:A9:4E:53:CF:9B:BE:8E:B3:1D:0D:2D:F6:1F:C6:1B:25:91:9B:70"
+    ]
+  }
+}]
